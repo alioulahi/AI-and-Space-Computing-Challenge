@@ -1,0 +1,14 @@
+python>=3.8
+torch>=2.0.0
+torchvision>=0.15.0
+numpy
+pandas
+matplotlib
+scikit-learn
+rasterio
+geopandas
+segmentation-models-pytorch
+tqdm
+albumentations
+opencv-python-headless
+jupyterlab
